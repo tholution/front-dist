@@ -6,7 +6,7 @@
     <title>Tholution</title>
     <meta
       name="description"
-      content="Shortcuts that cut down browser tabs; a basic video subtitle and annotation tool; a language correction tool without prompts."
+      content="Shortcuts that cut down browser tabs. A basic video subtitle and annotation tool. Language correction without prompts."
     />
     <link rel="icon" type="image/svg+xml" href="./logo.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -100,66 +100,27 @@
         text-decoration: none;
       }
       .hero-actions .quiet:hover { color: var(--ink); }
-      section { padding: 64px 0; }
-      section h2 {
-        font-family: Fraunces, serif;
-        font-weight: 560;
-        font-size: 28px;
-        margin: 0 0 8px;
-      }
-      .section-lead {
-        margin: 0 0 28px;
-        color: var(--muted);
-        max-width: 36rem;
-      }
-      .points {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 12px;
-      }
-      .sheet {
-        background: var(--sheet);
-        border: 1px solid var(--line);
-        border-radius: var(--radius);
-        padding: 18px 18px 20px;
-      }
-      .sheet h3 {
-        font-family: Fraunces, serif;
-        font-size: 22px;
-        font-weight: 560;
-        margin: 0 0 8px;
-      }
-      .sheet p { margin: 0; color: var(--muted); }
-      .how { border-top: 1px solid var(--line); }
-      .steps {
-        display: grid;
-        gap: 12px;
+      #tools { padding: 64px 0 80px; }
+      .features {
         margin: 0;
         padding: 0;
         list-style: none;
-        counter-reset: step;
-      }
-      .steps li {
         display: grid;
-        grid-template-columns: 36px 1fr;
-        gap: 14px;
-        align-items: start;
-        padding: 16px 18px;
-        background: var(--sheet);
-        border: 1px solid var(--line);
-        border-radius: var(--radius);
+        gap: 32px;
+        max-width: 36rem;
       }
-      .steps li::before {
-        counter-increment: step;
-        content: counter(step);
+      .features h2 {
         font-family: Fraunces, serif;
-        font-size: 22px;
         font-weight: 560;
-        color: var(--copper);
-        line-height: 1.1;
+        font-size: 28px;
+        line-height: 1.15;
+        margin: 0 0 6px;
       }
-      .steps strong { font-weight: 560; }
-      .steps p { margin: 4px 0 0; color: var(--muted); }
+      .features p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 16px;
+      }
       .foot {
         border-top: 1px solid var(--line);
         padding: 28px 0 40px;
@@ -172,14 +133,13 @@
       }
       .foot p { margin: 0; color: var(--muted); font-size: 14px; }
       @media (max-width: 800px) {
-        .points { grid-template-columns: 1fr; }
         .hero h1 { font-size: 36px; }
         .bar nav a:not(.sign-in) { display: none; }
       }
       @media (max-width: 640px) {
         .wrap { width: calc(100% - 40px); }
         .hero { padding: 48px 0 56px; }
-        section { padding: 48px 0; }
+        #tools { padding: 48px 0 56px; }
         .hero-actions { flex-wrap: wrap; }
       }
     </style>
@@ -189,8 +149,7 @@
       <div class="wrap bar">
         <a class="wordmark" href="./">Tholution</a>
         <nav>
-          <a href="#work">Work</a>
-          <a href="#how">How</a>
+          <a href="#tools">Tools</a>
           <a class="sign-in" href="https://app.tholution.com/login">Sign in</a>
         </nav>
       </div>
@@ -199,7 +158,7 @@
     <main>
       <section class="hero">
         <div class="wrap">
-          <h1>Tools for technical support</h1>
+          <h1>Tools for technical communication</h1>
           <p class="lede">
             Shortcuts that cut down browser tabs. A basic video subtitle and
             annotation tool. Language correction without prompts.
@@ -211,60 +170,20 @@
         </div>
       </section>
 
-      <section id="work">
+      <section id="tools">
         <div class="wrap">
-          <h2>What it is for</h2>
-          <p class="section-lead">
-            A few tools next to support work. Open what you need; nothing to
-            set up first.
-          </p>
-          <div class="points">
-            <article class="sheet">
-              <h3>Links and snippets</h3>
-              <p>
-                Keep the URLs and snippets you reach for on a ticket, grouped
-                however you like. Fewer tabs to hunt through.
-              </p>
-            </article>
-            <article class="sheet">
-              <h3>Recordings</h3>
-              <p>
-                Drop a screen capture. Mark the segment, add a subtitle or note.
-              </p>
-            </article>
-            <article class="sheet">
-              <h3>Replies</h3>
-              <p>
-                Paste a note or a reply and get a corrected version without
-                prompts.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="how" id="how">
-        <div class="wrap">
-          <h2>How it goes</h2>
-          <p class="section-lead">Sign in, open the tool you need, leave when you are done.</p>
-          <ol class="steps">
+          <ol class="features">
             <li>
-              <div>
-                <strong>Sign in</strong>
-                <p>Use the account you already have.</p>
-              </div>
+              <h2>Shortcuts</h2>
+              <p>Links and snippets, kept in one place.</p>
             </li>
             <li>
-              <div>
-                <strong>Open the tool you need</strong>
-                <p>Shortcuts, a recording, or a reply. Match what the work needs.</p>
-              </div>
+              <h2>Video editor</h2>
+              <p>A short video that explains a product, with subtitles and notes.</p>
             </li>
             <li>
-              <div>
-                <strong>Come back later</strong>
-                <p>What you saved is still there the next time you sign in.</p>
-              </div>
+              <h2>Language</h2>
+              <p>Translate and correct replies for users anywhere.</p>
             </li>
           </ol>
         </div>
